@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المهمة 01 - آلة حاسبة تفاعلية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-content">
+      <h1>المهمة 01 - آلة حاسبة تفاعلية</h1>
+      <p>الأسبوع 08 – أساسيات JavaScript</p>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="calculator" aria-label="آلة حاسبة تفاعلية">
+      <p class="calc-title">آلة حاسبة بلغة JAVASCRIPT</p>
+
+      <div class="display" id="display" dir="ltr" aria-live="polite">0</div>
+
+      <div class="buttons" dir="ltr">
+        <button type="button" class="btn btn-danger" data-action="clear" title="مسح الكل (Escape)">C</button>
+        <button type="button" class="btn btn-danger" data-action="backspace" title="حذف آخر رقم (Backspace)">⌫</button>
+        <button type="button" class="btn btn-operator" data-operator="%">%</button>
+        <button type="button" class="btn btn-operator" data-operator="/">÷</button>
+
+        <button type="button" class="btn" data-number="7">7</button>
+        <button type="button" class="btn" data-number="8">8</button>
+        <button type="button" class="btn" data-number="9">9</button>
+        <button type="button" class="btn btn-operator" data-operator="*">×</button>
+
+        <button type="button" class="btn" data-number="4">4</button>
+        <button type="button" class="btn" data-number="5">5</button>
+        <button type="button" class="btn" data-number="6">6</button>
+        <button type="button" class="btn btn-operator" data-operator="-">−</button>
+
+        <button type="button" class="btn" data-number="1">1</button>
+        <button type="button" class="btn" data-number="2">2</button>
+        <button type="button" class="btn" data-number="3">3</button>
+        <button type="button" class="btn btn-operator" data-operator="+">+</button>
+
+        <button type="button" class="btn btn-zero" data-number="0">0</button>
+        <button type="button" class="btn" data-number=".">.</button>
+        <span class="empty-cell" aria-hidden="true"></span>
+
+        <button type="button" class="btn btn-equals" data-action="equals" title="حساب النتيجة (Enter أو =)">=</button>
+      </div>
+    </section>
+
+    <section class="shortcuts-box">
+      <h2>اختصارات لوحة المفاتيح</h2>
+      <p>
+        استخدم <kbd>0–9</kbd> لإدخال الأرقام، و
+        <kbd>+</kbd> <kbd>−</kbd> <kbd>*</kbd> <kbd>/</kbd>
+        للعمليات الحسابية، و <kbd>Enter</kbd> أو <kbd>=</kbd>
+        لحساب النتيجة، و <kbd>Escape</kbd> للمسح، و
+        <kbd>Backspace</kbd> لحذف آخر رقم.
+      </p>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    جامعة الأقصى – تصميم وإدارة مواقع الإنترنت 1
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
